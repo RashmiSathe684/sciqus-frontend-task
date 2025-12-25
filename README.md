@@ -1,6 +1,6 @@
 # Sciqus Frontend Developer Task – Cozy Winter Café ☕❄️
 
-## Demo Link - 
+## Demo Link - https://sciqus-frontend-task.netlify.app/
 
 ---
 
