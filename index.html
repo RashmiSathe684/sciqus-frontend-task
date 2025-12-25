@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cozy Winter Café</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+      <h2>☕ Cozy Winter Café</h2>
+    </header>
+
+    <div class="page">
+      <aside class="sidebar">
+        <p>Menu</p>
+        <p>Orders</p>
+        <p>Offers</p>
+        <p>Reviews</p>
+      </aside>
+
+      <main class="main-content">
+        <!-- ROW 1 -->
+        <section class="row">
+          <!-- CONTAINER 1 -->
+          <div class="container container-1">
+            <h3>❄️ Winter Specials</h3>
+            <img
+              id="autoSlider"
+              class="slider-img"
+              src="assets/images/winter-specials/hot-chocolate.jpg"
+            />
+          </div>
+
+          <!-- CONTAINER 2 -->
+          <div class="container container-2">
+            <h3>📜 Winter Menu</h3>
+            <ul class="menu-list">
+              <li>☕ Cinnamon Latte</li>
+              <li>🍫 Hot Chocolate</li>
+              <li>🍵 Ginger Tea</li>
+              <li>🥐 Butter Croissant</li>
+              <li>🧁 Chocolate Muffin</li>
+            </ul>
+          </div>
+
+          <!-- CONTAINER 3 -->
+          <div class="container container-3">
+            <h3>🍂 Winter Combos</h3>
+            <img id="comboImage" class="slider-img" src="assets/combo1.jpg" alt="Winter Combo"/>
+            <div class="combo-controls">
+              <button class="arrow" onclick="prevCombo()">&#8592;</button>
+              <span id="comboText" class="combo-text"> Mocha + Brownie </span>
+              <button class="arrow" onclick="nextCombo()">&#8594;</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ROW 2 -->
+        <section class="row">
+          <!-- CONTAINER 4 -->
+          <div class="container container-4">
+            <h3>⭐ Café Highlights</h3>
+            <p>✔ Cozy seating</p>
+            <p>✔ Free Wi-Fi</p>
+            <p>✔ Freshly brewed drinks</p>
+            <p>✔ Winter ambience</p>
+          </div>
+
+          <!-- CONTAINER 5 -->
+          <div class="container container-5">
+            <h3>🚀 Explore Café</h3>
+            <div class="button-group">
+              <button>View Specials</button>
+              <button>Today’s Combos</button>
+            </div>
+          </div>
+
+          <!-- CONTAINER 6 -->
+          <div class="container container-6">
+            <h3>🎵 Cozy Winter Music</h3>
+            <p>Relax with soft winter tunes</p>
+            <audio controls>
+              <source src="assets/winter-music.mp3" type="audio/mpeg" />
+            </audio>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
